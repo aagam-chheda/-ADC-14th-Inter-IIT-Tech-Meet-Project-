@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<content>
+    <usage version="2.1.0">
+        <desc>DB miscellaneous information</desc>
+    </usage>
+    <tool>
+        <name>Innovus</name>
+        <version>20.10-p004_1</version>
+    </tool>
+    <design>
+        <name>top</name>
+        <timestamp>Sun Dec  7 18:37:46 2025</timestamp>
+        <savecmd>saveDesign</savecmd>
+    </design>
+    <os>
+        <name>Linux</name>
+        <arch>x86_64</arch>
+        <host>jcbose</host>
+        <user>*</user>
+    </os>
+</content>
+™              top.place.gz       «Ä™kâ2– –`˛
+Ô©8             viewDefinition.tcl       … Zœ€CN8K--êE        
+       inn.cmd.gz       mºÎu_*ÈU]”b+¶a`&
+             top.prop       Ä«˙È˝>z˙9»‹¯ü–
+             top.route.gz       VπÛ“¥3π·}t¯ô{Íëñ%     
+       top.fp.spr.gz       õ;™FlTÉ–m9y¿'Í
+      
+       top.metric.gz       LŸä\∏–ç{?ı≠?∂?Y	      
+       top.symtbl.gz       ãPÑ¢⁄BQpÒÏòíO˛U             top.init       eûÏèË2ãr¡“U≠Ñ›n1              top.aae.settings       ‘åŸè ≤ÈÄ	òÏ¯B~        
+       top.dbinfo       K≤rW‡a'ñÿ`H
+      	       top.fp.gz       a1ê!¨M`j€‚÷œ=Te              top.tcz       ÙÒ+˛‡˜Ì ÑfÛ:∞§àù      	       top.v.bin       'â-Æ≠¢sÃıç¨∏…cÜ      
+       top.globals       CÁùî€|ÔÇ?rs≤v(Zª…     	       top.pg.gz       }≥xé?(õÚL#=àR’             top.mode       ≥à^iM
+SEHméO«F˝      
+       top.v.bin_lib       ÿxRåHÕ=w"·∫¶“¯”—)             top.route.congmap.gz       @Í†∞Ú?vÜBLèîé›              top_power_constraints.tcl       S Ø7ÿLuù£:…ÿüC(Û              top.apa       RüOô#î¢ƒô„d¡JºG¬∆õ      
+       top.opconds       ‘åŸè ≤ÈÄ	òÏ¯B~               top.techData.gz       #F©Òg’ä¬6#ŸaP”íÉ)            gui.pref.tcl       »lÆ÷ó˘vÄGgÓv”⁄d≈             top.db.da.gz       âûë*êì%¬V…ﬁx—Dè·¥      "       libs/lef/uk65lscllmvbbr_7m2t0f.lef       K≤lÉ£∑gµ&¥“yeñuÜ             libs/lef/uk65lscllmvbbr.lef       %>
+˝—ãAa«YZ ‰ù.7     '       libs/mmmc/uk65lscllmvbbr_108c125_wc.lib       {µÚ∫< Xo9•∑Ã7ËÒ±âl    '       libs/mmmc/uk65lscllmvbbr_110c-40_bc.lib       ˜øÜj¢‡Åy®’D¡¿IÉz    

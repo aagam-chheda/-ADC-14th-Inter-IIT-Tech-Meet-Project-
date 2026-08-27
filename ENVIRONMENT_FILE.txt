@@ -1,0 +1,5 @@
+OS: Windows 11
+MATLAB Version: R2025b
+HDL Simulator: Synopsis VCS (Version: U-2022.12-SP2), Vivado 2023.2
+Synthesis Tool: Synopsis Design Compiler (Version: v20.10-p004_1)
+PDK Version: UMC65
